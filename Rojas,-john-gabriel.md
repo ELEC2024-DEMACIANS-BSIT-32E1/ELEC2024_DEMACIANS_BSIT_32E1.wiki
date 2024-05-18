@@ -1,0 +1,1 @@
+![Draft question 1](https://github.com/ELEC2024-DEMACIANS-BSIT-32E1/ELEC2024_DEMACIANS_BSIT_32E1/assets/155618686/bd4e0bbf-3f27-4ca8-b3c3-09e23087b462)
