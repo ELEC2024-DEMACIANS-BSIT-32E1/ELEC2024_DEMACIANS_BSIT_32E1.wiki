@@ -10,10 +10,8 @@ UPDATE
 ![tree (4)](https://github.com/ELEC2024-DEMACIANS-BSIT-32E1/ELEC2024_DEMACIANS_BSIT_32E1/assets/75025752/f79ffd2d-dd5b-4d64-a73d-0cbece0ca8aa)
 ![Characters](https://github.com/ELEC2024-DEMACIANS-BSIT-32E1/ELEC2024_DEMACIANS_BSIT_32E1/assets/75025752/8f0e39d3-0b27-4a46-9e5b-510fe942302b)
 
-
 CHARACTERS
 https://www.canva.com/design/DAGFos84JYI/bmW_9V4p3RFJ6viLO08xUg/editutm_content=DAGFos84JYI&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
-
 
 ![Characters (2)](https://github.com/ELEC2024-DEMACIANS-BSIT-32E1/ELEC2024_DEMACIANS_BSIT_32E1/assets/75025752/51f010c2-eded-4d48-948d-1ea3b590c925)
 ![Characters (3)](https://github.com/ELEC2024-DEMACIANS-BSIT-32E1/ELEC2024_DEMACIANS_BSIT_32E1/assets/75025752/6b600f6b-0a08-40c2-bc14-40f0f2f75f23)
