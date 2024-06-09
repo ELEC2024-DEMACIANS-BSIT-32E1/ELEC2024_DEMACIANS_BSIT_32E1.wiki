@@ -1,6 +1,0 @@
-[CHARACTER LINK](https://www.canva.com/design/DAGFos84JYI/bmW_9V4p3RFJ6viLO08xUg/edit?utm_content=DAGFos84JYI&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
-![3](https://github.com/ELEC2024-DEMACIANS-BSIT-32E1/ELEC2024_DEMACIANS_BSIT_32E1/assets/75025752/dcee573f-c520-42a0-b624-e65a8f6aadd1)
-![4](https://github.com/ELEC2024-DEMACIANS-BSIT-32E1/ELEC2024_DEMACIANS_BSIT_32E1/assets/75025752/02de5db7-9a32-48f8-8c62-5c06d162d8ec)
-![5](https://github.com/ELEC2024-DEMACIANS-BSIT-32E1/ELEC2024_DEMACIANS_BSIT_32E1/assets/75025752/c3c60d6f-ab2f-4432-a0b8-d4292a1b30a2)
-![6](https://github.com/ELEC2024-DEMACIANS-BSIT-32E1/ELEC2024_DEMACIANS_BSIT_32E1/assets/75025752/309ed75f-6446-49d1-98f1-597d9f4b7603)
-
