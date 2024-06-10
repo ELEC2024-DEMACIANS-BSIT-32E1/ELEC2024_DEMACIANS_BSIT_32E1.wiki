@@ -29,6 +29,11 @@ PERSONALITY INTRODUCTION
 ![Characters (10)](https://github.com/ELEC2024-DEMACIANS-BSIT-32E1/ELEC2024_DEMACIANS_BSIT_32E1/assets/75025752/f156417e-2f4c-4595-8349-3a74f16539d6)
 
 
+LANDING PAGE 
+
+![tree (5)](https://github.com/ELEC2024-DEMACIANS-BSIT-32E1/ELEC2024_DEMACIANS_BSIT_32E1/assets/75025752/72cbfe29-a609-4824-83dd-6563103392f9)
+
+
 CHARACTERS
 https://www.canva.com/design/DAGFos84JYI/bmW_9V4p3RFJ6viLO08xUg/editutm_content=DAGFos84JYI&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
@@ -60,7 +65,6 @@ https://www.canva.com/design/DAGFos84JYI/bmW_9V4p3RFJ6viLO08xUg/editutm_content=
 ![Characters (29)](https://github.com/ELEC2024-DEMACIANS-BSIT-32E1/ELEC2024_DEMACIANS_BSIT_32E1/assets/75025752/a5ddb262-c311-4c62-8ddc-dbed00354615)
 ![Characters (30)](https://github.com/ELEC2024-DEMACIANS-BSIT-32E1/ELEC2024_DEMACIANS_BSIT_32E1/assets/75025752/359e77d2-3d36-42a1-b903-62f28a1e3752)
 ![Characters (31)](https://github.com/ELEC2024-DEMACIANS-BSIT-32E1/ELEC2024_DEMACIANS_BSIT_32E1/assets/75025752/9375998f-bce4-4ebf-bbe8-865f83919bd0)
-
 ![Characters (16)](https://github.com/ELEC2024-DEMACIANS-BSIT-32E1/ELEC2024_DEMACIANS_BSIT_32E1/assets/75025752/473100db-0051-4b88-bf10-3dcca6132d83)
 ![Characters (17)](https://github.com/ELEC2024-DEMACIANS-BSIT-32E1/ELEC2024_DEMACIANS_BSIT_32E1/assets/75025752/a4c136fb-8b61-49ad-981a-c92d4bb4129d)
 
