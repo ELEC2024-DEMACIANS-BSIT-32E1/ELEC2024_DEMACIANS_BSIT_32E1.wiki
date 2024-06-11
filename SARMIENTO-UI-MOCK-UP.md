@@ -58,6 +58,9 @@ LANDING PAGE
 
 ![tree (5)](https://github.com/ELEC2024-DEMACIANS-BSIT-32E1/ELEC2024_DEMACIANS_BSIT_32E1/assets/75025752/72cbfe29-a609-4824-83dd-6563103392f9)
 
+LANDING PAGE UPDATED 
+![tree (6)](https://github.com/ELEC2024-DEMACIANS-BSIT-32E1/ELEC2024_DEMACIANS_BSIT_32E1/assets/75025752/c01aa0ad-c31c-4c1d-aac9-aa12250f11d4)
+
 
 CHARACTERS
 https://www.canva.com/design/DAGFos84JYI/bmW_9V4p3RFJ6viLO08xUg/editutm_content=DAGFos84JYI&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
