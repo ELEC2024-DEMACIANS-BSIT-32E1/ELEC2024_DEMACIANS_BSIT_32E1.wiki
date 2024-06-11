@@ -4,3 +4,6 @@ About Us Page.
 
 Landing Page
 ![image](https://github.com/ELEC2024-DEMACIANS-BSIT-32E1/ELEC2024_DEMACIANS_BSIT_32E1/assets/160833955/0c48a79d-a1f4-49ca-8276-d56e701b4601)
+
+introduction
+![Explorers](https://github.com/ELEC2024-DEMACIANS-BSIT-32E1/ELEC2024_DEMACIANS_BSIT_32E1/assets/160833955/40b263de-312d-47a7-831e-90168b994e83)
